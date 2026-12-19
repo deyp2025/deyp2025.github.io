@@ -29,4 +29,16 @@ My research lies at the intersection of functional analysis, operator theory, an
   P. Dey, Z. Easley, and Monika · *Submitted* · [arXiv](https://arxiv.org/abs/2512.22497){:.publication-link}
 {:.publication-list}
 
+
+## Undergraduate Research
+
+I enjoy involving undergraduates in research, and I am happy to talk with students interested in projects in analysis, linear algebra, or operator theory.
+
+- **Numerical ranges of tripotent matrices** (2026–present)  
+  Supervising an undergraduate student on classifying the numerical range of 4×4 matrices satisfying *A*³ = *A*.
+
+- **[Kinnaird Summer Research Program](https://alexricemath.com/kinnaird-program/): Classical and Density Ramsey Theory** (Summer 2026)  
+  Instructional assistant; program led by [Alex Rice](https://alexricemath.com/).
+{:.publication-list}
+
 Research profiles: [Google Scholar](https://scholar.google.com/citations?user=Pl2Ei5kAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-1064-7735) · [ResearchGate](https://www.researchgate.net/profile/Priyadarshi-Dey-2)
