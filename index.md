@@ -11,6 +11,6 @@ I am also a [Project NExT Fellow](https://maa.org/maa-project-next/) in the **Si
 
 I earned my Ph.D. in Mathematics from the [University of Memphis](https://www.memphis.edu/msci/) in 2021 under the guidance of [Dr. Fernanda Botelho](https://www.memphis.edu/msci/people/mbotelho.php). I received my master's degree in Mathematics from the [Indian Institute of Science Education and Research Kolkata](https://math.iiserkol.ac.in/) and my bachelor's degree in Mathematics from the [University of Calcutta](https://www.caluniv.ac.in/).
 
-Prior to joining Millsaps, I held visiting positions at [Kenyon College](https://www.kenyon.edu/) (2023–2025), the [University of South Florida](https://www.usf.edu/) (2022–2023), and [Virginia Tech](https://www.vt.edu/) (2021–22).
+Prior to joining Millsaps, I held visiting positions at [Kenyon College](https://www.kenyon.edu/) (2023–2025), the [University of South Florida](https://www.usf.edu/) (2022–2023), and [Virginia Tech](https://www.vt.edu/) (2021–2022).
 
 <p class="page-updated"><em>Last updated: December 2026.</em></p>
