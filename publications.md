@@ -35,7 +35,7 @@ My research lies at the intersection of functional analysis, operator theory, an
 I enjoy involving undergraduates in research, and I am happy to talk with students interested in projects in analysis, linear algebra, or operator theory.
 
 - **Numerical ranges of tripotent matrices** (2026–present)  
-  Supervising an undergraduate student on classifying the numerical range of 4×4 matrices satisfying *A*³ = *A*.
+  Supervising an undergraduate student on classifying the numerical range of certain classes of matrices.
 
 - **[Kinnaird Summer Research Program](https://alexricemath.com/kinnaird-program/): Classical and Density Ramsey Theory** (Summer 2026)  
   Instructional assistant; program led by [Alex Rice](https://alexricemath.com/).
