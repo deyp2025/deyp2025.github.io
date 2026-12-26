@@ -17,7 +17,7 @@ My research lies at the intersection of functional analysis, operator theory, an
 ## Preprints
 
 - **Nonparametric Regression with Measurement Error in Banach Spaces**  
-  P. Guha Niyogi and **P. Dey** · 2026 · [arXiv](https://arxiv.org/abs/2609.14844){:.publication-link}
+  [P. Guha Niyogi](https://sites.google.com/view/pratimguhaniyogi/) and **P. Dey** · 2026 · [arXiv](https://arxiv.org/abs/2609.14844){:.publication-link}
 
 - **The Bishop–Phelps–Bollobás Property for Extremally Disconnected Ranges**  
   T. Amrutam, **P. Dey**, C. Liu, and Monika · 2026 · [arXiv](https://arxiv.org/abs/2606.12080){:.publication-link}
