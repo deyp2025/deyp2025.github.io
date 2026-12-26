@@ -8,10 +8,10 @@ My research lies at the intersection of functional analysis, operator theory, an
 ## Published Articles
 
 - **Projections in the Convex Hull of Isometries on Absolutely Continuous Function Spaces**  
-  F. Botelho, **P. Dey**, and Z. Easley · *J. Math. Anal. Appl.* 520 (2023), 126875 · [Journal](https://doi.org/10.1016/j.jmaa.2022.126875){:.publication-link}
+  [F. Botelho](https://www.memphis.edu/msci/people/mbotelho.php), **P. Dey**, and [Z. Easley](https://www.memphis.edu/msci/people/zkeasley.php) · *J. Math. Anal. Appl.* 520 (2023), 126875 · [Journal](https://doi.org/10.1016/j.jmaa.2022.126875){:.publication-link}
 
 - **Hermitian Projections on Some Banach Spaces and Related Topics**  
-  F. Botelho, **P. Dey**, and D. Ilišević · *Linear Algebra Appl.* 598 (2020), 92–104 · [Journal](https://doi.org/10.1016/j.laa.2020.03.036){:.publication-link}
+  [F. Botelho](https://www.memphis.edu/msci/people/mbotelho.php), **P. Dey**, and [D. Ilišević](https://web.math.pmf.unizg.hr/~ilisevic/) · *Linear Algebra Appl.* 598 (2020), 92–104 · [Journal](https://doi.org/10.1016/j.laa.2020.03.036){:.publication-link}
 {:.publication-list}
 
 ## Preprints
